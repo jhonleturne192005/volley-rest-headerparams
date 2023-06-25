@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">JSONAPIRESTFULCONPARAMETROSENELHEADERUSANDOVOLLEY</string>
+
+    <string name="tituloPagina">JSON API RESTFUL (VOLLEY)</string>
+    <string name="tituloResult">JSON API RESULT</string>
+
+</resources>
